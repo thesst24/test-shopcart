@@ -5,12 +5,13 @@ import HeaderMenu from "./HeaderMenu";
 
 export default function Header() {
     return(
-        <header>
-            <Container >
+        <header className="bg-white py-5 border-b-black/20">
+            <Container className="flex items-center justify-between">
                 {/* Logo */}
                 <Logo />
                 {/* NavButton */}
                 <HeaderMenu />
+                <div>Other</div>
                 {/* NavAdmin */}
             </Container>
         </header>
